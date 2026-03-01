@@ -79,6 +79,8 @@ proceed to pay.
 Running the Application: 
 - Start metro Bundler: npx react-native start
 - Launch emulador: npx react-native run-android
-- the user credentials: Username:mor_2314, password 123
+- the user credentials:
+- ![WhatsApp Image 2026-03-01 at 1 03 22 AM](https://github.com/user-attachments/assets/3f567458-26e9-4b2f-93cb-7a12c89cf3e5)
+
 - 
 
